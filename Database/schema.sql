@@ -1,0 +1,2 @@
+-- placeholder: Our Little World keeps its texts in Database/data/content.json, so no tables are needed right now.
+-- If you ever add one (for example a guestbook), define it here and add a numbered file to migrations/.

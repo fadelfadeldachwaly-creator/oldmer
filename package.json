@@ -1,0 +1,17 @@
+{
+  "name": "our-little-world",
+  "version": "3.2.0",
+  "private": true,
+  "description": "A private little world for two. Local: node Backend/server.js (no packages). Online: Netlify (static site + one function + Netlify Blobs).",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node Backend/server.js",
+    "test": "node --test Backend/tests/js/api.test.js",
+    "test:netlify": "node --test Backend/tests/js/netlify.test.mjs",
+    "build": "node Backend/scripts/build_netlify.js",
+    "check": "python3 Backend/scripts/check_setup.py"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

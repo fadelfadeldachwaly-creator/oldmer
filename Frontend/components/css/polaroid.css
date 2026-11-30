@@ -1,0 +1,7 @@
+/* ===== Polaroids ===== */
+.pol{--tilt:0deg;background:var(--paper);padding:10px 10px 12px;border-radius:3px;box-shadow:0 12px 24px -12px rgba(50,25,30,.5),0 0 0 1px var(--paper-edge);transform:rotate(var(--tilt));transition:transform .4s var(--ease),box-shadow .4s}
+.pol img{width:100%;height:auto;border-radius:1px;background:var(--surface-secondary)}
+.pol figcaption{margin-top:9px;font-family:var(--font-hand);font-size:1.18rem;line-height:1.15;color:var(--pol-text)}
+.pol .when{display:block;font-family:var(--font-body);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:3px}
+.pol .broken-msg{padding:30px 10px;text-align:center;font-size:.85rem;color:var(--text-secondary)}
+

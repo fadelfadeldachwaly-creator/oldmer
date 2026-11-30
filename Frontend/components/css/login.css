@@ -1,0 +1,6 @@
+/* ===== Log in ===== */
+.login-card .gate-form{display:grid;gap:12px;margin-top:14px}
+.login-card .field input{text-align:left}
+.login-card .field input.code{text-align:center;font-size:1.6rem;letter-spacing:.5em;font-variant-numeric:tabular-nums}
+.login-card .gate-msg.ok{color:var(--text-secondary)}
+.login-card .tip{background:var(--surface-secondary);border-radius:12px;padding:10px 12px;font-size:.85rem;text-align:left;color:var(--text-secondary)}

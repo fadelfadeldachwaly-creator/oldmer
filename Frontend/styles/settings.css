@@ -1,0 +1,28 @@
+/* ===== Settings ===== */
+#v-settings .mount{display:grid;gap:18px;max-width:720px}
+.set-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 20px 22px;box-shadow:var(--shadow);display:grid;gap:12px}
+.set-card .section-t{margin:0}
+.set-card .sec-sub{margin:0}
+.set-note{color:var(--text-secondary);font-size:.95rem}
+.set-card .row{display:flex;flex-wrap:wrap;gap:10px}
+.stack{display:grid;gap:10px}
+.set-card .switch{max-width:none}
+.switch small{display:block;color:var(--text-secondary);font-size:.82rem;margin-top:2px}
+.set-field{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.set-field select{font:inherit;padding:.6em 1em;border-radius:var(--btn-radius);border:1.5px solid var(--border);background:var(--background);color:var(--text-primary)}
+.dl-bar{height:10px;border-radius:99px;background:var(--surface-secondary);overflow:hidden}
+.dl-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent-secondary),var(--accent));transition:width .3s}
+.dl-bar:not([hidden]) i{background-size:200% 100%;animation:dlflow 1.4s linear infinite}
+@keyframes dlflow{to{background-position:-200% 0}}
+/* calm mode: no animations at all */
+html.calm *,html.calm *::before,html.calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.calm .fx-hearts,html.calm #progress,html.calm .trail,html.calm .burst{display:none!important}
+html.calm .split .ch,html.calm .reveal{opacity:1!important;transform:none!important}
+.set-label{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-secondary);margin:2px 0 8px}
+.palettes{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-bottom:18px}
+.palette{display:grid;gap:6px;justify-items:start;text-align:left;padding:12px;border:1.5px solid var(--border);border-radius:14px;background:var(--surface);position:relative;transition:transform .2s,border-color .2s,box-shadow .2s}
+.palette:hover{transform:translateY(-2px)}
+.palette[aria-checked="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.pal-dots{display:flex}.pal-dots i{width:22px;height:22px;border-radius:50%;border:2px solid var(--surface);margin-right:-6px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.pal-name{font-weight:600;font-size:.92rem}
+.palette small{position:absolute;top:8px;right:8px;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--on-accent);background:var(--accent);padding:.1em .6em;border-radius:99px}

@@ -1,0 +1,20 @@
+/* ===== Screens (gate / envelope) ===== */
+.screen{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px 16px;overflow:auto;background:var(--bg-image),var(--background);animation:fadeIn .8s var(--ease)}
+.screen.out{opacity:0;transition:opacity .6s}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.gate-card{width:min(100%,400px);text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:36px 26px 30px;box-shadow:var(--shadow)}
+.gate-card h1{font-family:var(--font-head);font-weight:600;font-size:2.1rem;line-height:1.1;margin:14px 0 6px}
+.gate-card p{color:var(--text-secondary);font-size:.98rem}
+.gate-seal{width:60px;aspect-ratio:1;margin:0 auto;border-radius:50%;display:grid;place-items:center;color:#ffe9e4;font-size:1.5rem;background:radial-gradient(circle at 35% 30%,#c9485f,#8e2234 60%,#6d1626);box-shadow:0 8px 16px -6px rgba(110,20,40,.6),inset 0 -3px 6px rgba(0,0,0,.25)}
+[data-theme="fawzeyaa"] .gate-seal,[data-theme="fawzeyaa"] .seal{background:radial-gradient(circle at 35% 30%,#cdb6ff,#8a63ee 60%,#5a39c0);color:#1a1131}
+.gate-form{margin-top:20px;display:grid;gap:12px}
+.field{display:flex;border:1.5px solid var(--border);border-radius:var(--btn-radius);background:var(--background);overflow:hidden}
+.field input{flex:1;min-width:0;padding:.8em 1.1em;font:inherit;border:0;background:transparent;color:var(--text-primary);text-align:center;letter-spacing:.04em}
+.field input:focus{outline:none}
+.field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.field button{padding:0 1em;font-size:.82rem;font-weight:600;color:var(--accent)}
+.gate-msg{min-height:1.4em;color:var(--accent);font-size:.92rem}
+.gate-hint{font-family:var(--font-hand);font-size:1.3rem;color:var(--text-secondary)}
+.shake{animation:shake .45s}
+@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+

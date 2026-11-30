@@ -1,0 +1,22 @@
+.env
+Database/data/secret.key
+Database/data/*.db
+Database/data/*.db-*
+Database/backup/*.zip
+node_modules/
+__pycache__/
+Database/passwords/
+Database/data/notes.json
+
+# Netlify build output and runtime data
+Backend/build/
+Database/json/netlify-*.json
+.netlify/
+Database/data/ideas.json
+Database/data/letters.json
+Database/data/gallery.json
+Database/assets/images/uploads/
+
+dist/
+node_modules/
+.netlify/

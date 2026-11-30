@@ -1,0 +1,35 @@
+/* ===== Envelope (shared by welcome screen, letters grid and letter modal) ===== */
+.env{--w:min(86vw,380px);width:var(--w);aspect-ratio:3/2;position:relative;display:block;container-type:inline-size;text-align:left;border-radius:6px}
+.env-body{position:absolute;inset:0;filter:drop-shadow(0 18px 20px rgba(60,30,35,.3))}
+.env-back{position:absolute;inset:0;background:var(--env-inner);border-radius:5px}
+.env-paper{position:absolute;left:5%;right:5%;top:7%;height:88%;z-index:2;border-radius:3px;background:var(--paper);box-shadow:0 0 0 1px var(--paper-edge);transition:transform .9s var(--ease) .45s;
+  background-image:repeating-linear-gradient(180deg,transparent 0 11%,var(--paper-edge) 11% 11.6%)}
+.env-front{position:absolute;inset:0;z-index:3;background:var(--env-front);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:5px}
+.env-flap{position:absolute;left:0;top:0;width:100%;height:56%;z-index:4;background:var(--env-flap);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transform:perspective(900px) rotateX(0);transition:transform .85s var(--ease)}
+.env-to{position:absolute;left:0;right:0;bottom:11%;z-index:5;text-align:center;font-family:var(--font-hand);font-size:9.5cqw;line-height:1;color:var(--text-primary);transition:opacity .4s}
+.seal{position:absolute;left:50%;top:56%;width:17%;aspect-ratio:1;z-index:6;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;color:#ffe9e4;font-size:7.5cqw;background:radial-gradient(circle at 35% 30%,#c9485f,#8e2234 60%,#6d1626);box-shadow:0 5px 10px -3px rgba(110,20,40,.6),inset 0 -2px 4px rgba(0,0,0,.25)}
+.env.is-open .env-flap{transform:perspective(900px) rotateX(180deg);z-index:1}
+.env.is-open .env-paper{transform:translateY(-58%)}
+.env.is-open .env-to{opacity:0}
+.env.is-open .seal{animation:sealBreak .7s var(--ease) forwards}
+@keyframes sealBreak{0%{transform:translate(-50%,-50%) scale(1)}35%{transform:translate(-50%,-50%) scale(1.2) rotate(-6deg)}100%{transform:translate(-50%,-30%) scale(.6) rotate(8deg);opacity:0}}
+.env-mini .env-to{display:none}
+.env-mini{--w:100%}
+
+/* Welcome screen */
+.stage{display:grid;place-items:center;gap:26px;padding:70px 0 30px;width:100%;justify-items:center}
+#envBtn{transition:transform .8s var(--ease),opacity .7s;animation:floaty 5s ease-in-out infinite;margin-top:34px}
+#envBtn:hover{filter:brightness(1.03)}
+#envBtn.is-open{animation:none}
+#envBtn.away{opacity:0;transform:translateY(24px) scale(.92);pointer-events:none}
+@keyframes floaty{50%{transform:translateY(-6px)}}
+.tap-hint{font-family:var(--font-hand);font-size:1.5rem;color:var(--text-secondary);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+.letter-card{width:min(92vw,540px);max-height:calc(100vh - 110px);overflow:auto;background:var(--paper);border:1px solid var(--paper-edge);border-radius:8px;padding:34px clamp(22px,6vw,44px) 30px;box-shadow:var(--shadow);transform-origin:50% 0;animation:unfold 1.05s var(--ease) both}
+@keyframes unfold{from{transform:perspective(1200px) rotateX(-80deg) scaleY(.3);opacity:0}to{transform:none;opacity:1}}
+.eyebrow{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.letter-card .eyebrow{text-align:center;margin-bottom:14px}
+.prose p{font-family:var(--font-head);font-size:clamp(1.25rem,3.8vw,1.45rem);line-height:1.5;font-weight:500;margin-bottom:.9em}
+.sign{font-family:var(--font-hand);font-size:2rem;color:var(--accent);margin:6px 0 18px}
+.letter-card .btn{width:100%}
+

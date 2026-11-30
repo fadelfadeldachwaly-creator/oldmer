@@ -1,0 +1,22 @@
+/* ===== Pattern lock ===== */
+.pattern-card{width:min(100%,380px)}
+.pad-host{margin:16px auto 4px;display:grid;place-items:center}
+.pad{width:min(72vw,290px);aspect-ratio:1;touch-action:none;user-select:none;-webkit-user-select:none;border-radius:24px;background:var(--surface-secondary);outline-offset:4px;cursor:pointer}
+.pad svg{width:100%;height:100%;display:block;overflow:visible}
+.pad .halo{fill:var(--accent);opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.4);transition:opacity .25s,transform .35s var(--ease)}
+.pad .dot{fill:var(--text-secondary);opacity:.55;transition:fill .2s,opacity .2s,r .2s}
+.pad .ring{fill:none;stroke:var(--border);stroke-width:2}
+.pad .on .halo{opacity:.25;transform:scale(1)}
+.pad .on .dot{fill:var(--accent);opacity:1;r:11}
+.pad .kb .ring{stroke:var(--accent);stroke-width:3}
+.pad .path{fill:none;stroke:var(--accent);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.pad .tail{stroke:var(--accent);stroke-width:7;stroke-linecap:round;opacity:.5}
+.pad.bad .path,.pad.bad .tail{stroke:#d64c5a}.pad.bad .on .dot{fill:#d64c5a}.pad.bad .on .halo{fill:#d64c5a}
+.pad.bad{animation:shake .45s}
+.pad.good .on .halo{animation:padPulse .6s ease-out}
+@keyframes padPulse{to{transform:scale(2);opacity:0}}
+.pad.off{opacity:.45;pointer-events:none}
+.pat-links{display:grid;gap:6px;margin-top:8px}
+.linkbtn{background:none;border:0;color:var(--text-secondary);text-decoration:underline;font:inherit;font-size:.92rem;padding:8px;cursor:pointer}
+.linkbtn:hover{color:var(--accent)}
+.gate-msg:empty{display:none}

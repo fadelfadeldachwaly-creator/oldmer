@@ -1,0 +1,16 @@
+/* ===== Our Notes ===== */
+#v-notes .mount{display:grid;gap:26px;max-width:720px}
+.note-list{display:grid;gap:16px}
+.note{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px 16px;box-shadow:var(--shadow)}
+.note.fresh{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent),var(--shadow)}
+.note header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.note .from{font-family:var(--font-hand);font-size:1.5rem;color:var(--accent);line-height:1}
+.note .new{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;background:var(--accent);color:var(--on-accent);border-radius:99px;padding:.2em .7em}
+.note .body{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;color:var(--text-primary);font-size:1.05rem}
+.note time{display:block;margin-top:10px;font-size:.8rem;color:var(--text-secondary)}
+.note-write{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;display:grid;gap:12px}
+.note-write .section-t,.note-write .sec-sub{margin:0}
+.note-write textarea{width:100%;font:inherit;padding:.8em 1em;border-radius:14px;border:1.5px solid var(--border);background:var(--background);color:var(--text-primary);resize:vertical;min-height:110px}
+.note-write textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.row.between{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.count{color:var(--text-secondary)}

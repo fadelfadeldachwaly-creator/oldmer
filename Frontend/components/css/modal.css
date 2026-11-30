@@ -1,0 +1,21 @@
+/* ===== Modal (lightbox + letters) ===== */
+.modal{position:fixed;inset:0;z-index:1300;display:grid;place-items:center;padding:16px;background:rgba(25,12,18,.8);backdrop-filter:blur(6px);animation:fadeIn .3s}
+[data-theme="fawzeyaa"] .modal{background:rgba(10,6,24,.86)}
+.modal-box{position:relative;max-width:100%;max-height:100%;display:grid;place-items:center}
+.mclose{position:absolute;top:-4px;right:-4px;z-index:5;width:46px;height:46px;border-radius:50%;background:var(--surface);color:var(--text-primary);display:grid;place-items:center;box-shadow:var(--shadow);transform:translate(0,-100%)}
+.lb{display:grid;gap:12px;justify-items:center;touch-action:pan-y}
+.lb .pol{width:auto;max-width:min(94vw,820px);transform:none;padding:12px 12px 14px}
+.lb img{max-height:calc(100vh - 230px);width:auto;max-width:100%;margin:0 auto}
+.lb-bar{display:flex;align-items:center;gap:14px;color:#fff;font-size:.9rem}
+.lb-bar button{width:46px;height:46px;border-radius:50%;background:var(--surface);color:var(--text-primary);display:grid;place-items:center;box-shadow:var(--shadow)}
+.lb-bar button:disabled{opacity:.35;cursor:default}
+.lb figure{animation:fadeIn .35s}
+.modal-letter .modal-box{width:min(94vw,560px)}
+.mini-stage{display:grid;place-items:center;padding:60px 0 20px}
+.mini-stage .env{--w:min(78vw,320px);transition:opacity .6s,transform .7s var(--ease)}
+.mini-stage .env.away{opacity:0;transform:translateY(20px) scale(.9);position:absolute}
+.lpaper{width:100%;max-height:calc(100vh - 90px);overflow:auto;background:var(--paper);background-image:repeating-linear-gradient(180deg,transparent 0 2.2rem,var(--paper-edge) 2.2rem calc(2.2rem + 1px));border-radius:8px;padding:30px clamp(20px,6vw,40px) 26px;box-shadow:var(--shadow);transform-origin:50% 0;animation:unfold 1s var(--ease) both}
+.lpaper h2{font-family:var(--font-head);font-weight:600;font-size:clamp(1.6rem,6vw,2.1rem);line-height:1.1;margin:6px 0 18px}
+.lpaper .pending{font-style:italic;color:var(--text-secondary)}
+.lpaper .btn{margin-top:6px}
+

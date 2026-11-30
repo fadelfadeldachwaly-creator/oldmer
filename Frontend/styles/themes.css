@@ -1,0 +1,15 @@
+/* ===== Fawzeyaa theme: same layout, different variables ===== */
+[data-theme="fawzeyaa"]{
+  --background:#150f26; --surface:#211739; --surface-secondary:#2c2050;
+  --text-primary:#f1ebff; --text-secondary:#bcaedc;
+  --accent:#b9a0ff; --accent-secondary:#7a5cf0; --gold:#d9c6ff;
+  --on-accent:#1a1131;
+  --border:rgba(185,160,255,.22);
+  --shadow:0 0 0 1px rgba(185,160,255,.12),0 24px 50px -22px rgba(122,92,240,.7);
+  --paper:#2a1f4a; --paper-edge:rgba(185,160,255,.25);
+  --env-front:linear-gradient(180deg,#3a2c66,#2c2150); --env-flap:linear-gradient(180deg,#46367a,#33265e); --env-inner:#241a44;
+  --bg-image:radial-gradient(1000px 560px at 85% -10%,rgba(140,100,255,.32),transparent 60%),radial-gradient(900px 520px at 0% 105%,rgba(100,70,220,.26),transparent 60%);
+  --grain-op:.18; --grain-blend:screen;
+  --btn-radius:12px; --btn-shadow:0 0 0 1px rgba(185,160,255,.4),0 0 26px -4px rgba(150,115,255,.75); --btn-hover:translateY(-2px) scale(1.03);
+  --ghost-display:block; --pol-text:#d8ccf5;
+}

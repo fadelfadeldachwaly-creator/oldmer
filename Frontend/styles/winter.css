@@ -1,0 +1,31 @@
+/* ===== Winter: snow, lights and a snowman ===== */
+.winter{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.flake{position:absolute;top:-14px;width:var(--sz);height:var(--sz);border-radius:50%;background:#fff;opacity:var(--op);box-shadow:0 0 6px rgba(160,200,240,.9);animation:snowfall var(--dur) linear var(--del) infinite}
+@keyframes snowfall{0%{transform:translate(0,-6vh)}50%{transform:translate(var(--sway),55vh)}100%{transform:translate(calc(var(--sway) * -.5),108vh)}}
+.snowground{position:absolute;left:-5%;right:-5%;bottom:calc(var(--nav-h) - 22px);height:34px;background:radial-gradient(40px 22px at 20px 22px,#fff 98%,transparent) 0 0/80px 34px repeat-x;opacity:.95;filter:drop-shadow(0 -2px 3px rgba(130,170,210,.35))}
+.xlights{position:absolute;left:0;right:0;top:0;height:22px;display:flex;justify-content:space-around;border-top:0}
+.xlights::before{content:"";position:absolute;left:0;right:0;top:2px;height:8px;border-bottom:2px solid #2c4a3a;border-radius:0 0 50% 50%/0 0 100% 100%;opacity:.6}
+.xlights i{position:relative;top:7px;width:9px;height:13px;border-radius:50% 50% 60% 60%;background:var(--c);box-shadow:0 0 12px 2px var(--c);animation:twinkle 1.8s ease-in-out var(--d) infinite}
+.xlights i::before{content:"";position:absolute;left:2px;top:-4px;width:5px;height:5px;background:#3a3a3a;border-radius:1px}
+@keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.88)}}
+.winter-on .topbar{border-bottom-color:rgba(160,200,240,.5)}
+html.winter-on body{background-attachment:fixed}
+html.winter-on:not(.calm) .view-head h1{text-shadow:0 2px 0 rgba(255,255,255,.9)}
+
+.snowman{position:fixed;z-index:55;bottom:calc(var(--nav-h) + var(--safe-b) - 6px);width:104px;background:none;border:0;padding:0;cursor:pointer;transform:translateY(120%);transition:transform .7s cubic-bezier(.3,1.5,.5,1),opacity .5s}
+.snowman.sm-left{left:10px}.snowman.sm-right{right:10px}
+.snowman.in{transform:translateY(0)}
+.snowman.poof{opacity:0;transform:translateY(0) scale(.6)}
+.snowman svg{width:100%;display:block;filter:drop-shadow(0 8px 10px rgba(60,90,130,.3))}
+.snowman.in svg{animation:smbounce 2.4s ease-in-out .7s infinite}
+@keyframes smbounce{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-6px) rotate(1.5deg)}}
+.sm-arm-r{transform-origin:86px 100px}.snowman.in .sm-arm-r{animation:smwave .55s ease-in-out .9s infinite alternate}
+@keyframes smwave{from{transform:rotate(-8deg)}to{transform:rotate(22deg)}}
+.sm-say{position:absolute;bottom:100%;margin-bottom:6px;left:50%;transform:translateX(-50%);width:max-content;max-width:210px;padding:.55em .9em;border-radius:16px;background:#fff;color:#1b2f44;font-family:var(--font-hand);font-size:1.15rem;line-height:1.2;box-shadow:0 8px 20px -8px rgba(40,80,130,.5)}
+.snowman.sm-left .sm-say{left:0;transform:none}.snowman.sm-right .sm-say{left:auto;right:0;transform:none}
+.snowpuff{position:fixed;z-index:60;width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 6px #bcd8f2;pointer-events:none;animation:puff 1s ease-out forwards}
+@keyframes puff{to{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+html.calm .winter .flake,html.calm .winter .xlights i{animation:none}
+html.calm .snowman{display:none}
+@media(prefers-reduced-motion:reduce){.flake,.xlights i,.snowman svg,.sm-arm-r{animation:none!important}.snowman{transition:none}}
+@media(min-width:900px){.snowman{bottom:0;width:130px}.snowground{bottom:-4px}}

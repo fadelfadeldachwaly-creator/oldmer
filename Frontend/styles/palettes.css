@@ -1,0 +1,61 @@
+/* ===== Colour palettes (Settings > Colours). Cream & Rose is the default in main.css. ===== */
+[data-palette="lavender"]{
+  --background:#f1ecf8; --surface:#fbf8ff; --surface-secondary:#e4daf2;
+  --text-primary:#2c2240; --text-secondary:#62577a;
+  --accent:#6d4bb8; --accent-secondary:#a58be0; --gold:#b79bd6; --on-accent:#ffffff;
+  --border:rgba(109,75,184,.18); --shadow:0 18px 40px -20px rgba(109,75,184,.4);
+  --paper:#fdfaff; --paper-edge:rgba(109,75,184,.14);
+  --env-front:linear-gradient(180deg,#ece2f8,#dccdf0); --env-flap:linear-gradient(180deg,#e4d8f4,#d2c2ea); --env-inner:#cbbae6;
+  --bg-image:radial-gradient(900px 500px at 85% -5%,rgba(165,139,224,.24),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(109,75,184,.12),transparent 60%);
+  --btn-shadow:0 8px 20px -10px rgba(109,75,184,.7); --pol-text:#62577a;
+}
+[data-palette="sky"]{
+  --background:#eaf3f9; --surface:#f8fcff; --surface-secondary:#d8e8f3;
+  --text-primary:#1f3347; --text-secondary:#536b80;
+  --accent:#2d6fa6; --accent-secondary:#7fb4dc; --gold:#8fb8d8; --on-accent:#ffffff;
+  --border:rgba(45,111,166,.18); --shadow:0 18px 40px -20px rgba(45,111,166,.4);
+  --paper:#fbfdff; --paper-edge:rgba(45,111,166,.14);
+  --env-front:linear-gradient(180deg,#e0eef8,#cbe0ef); --env-flap:linear-gradient(180deg,#d6e8f5,#c0d8ea); --env-inner:#b9d2e6;
+  --bg-image:radial-gradient(900px 500px at 85% -5%,rgba(127,180,220,.24),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(45,111,166,.12),transparent 60%);
+  --btn-shadow:0 8px 20px -10px rgba(45,111,166,.7); --pol-text:#536b80;
+}
+[data-palette="mint"]{
+  --background:#ecf5ee; --surface:#f9fffa; --surface-secondary:#dbeadf;
+  --text-primary:#1f3a2b; --text-secondary:#55705f;
+  --accent:#2f7a56; --accent-secondary:#85bf9f; --gold:#9bbf8a; --on-accent:#ffffff;
+  --border:rgba(47,122,86,.18); --shadow:0 18px 40px -20px rgba(47,122,86,.4);
+  --paper:#fbfffc; --paper-edge:rgba(47,122,86,.14);
+  --env-front:linear-gradient(180deg,#e2f1e6,#cde4d3); --env-flap:linear-gradient(180deg,#d8ebde,#c3dccb); --env-inner:#bcd7c5;
+  --bg-image:radial-gradient(900px 500px at 85% -5%,rgba(133,191,159,.24),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(47,122,86,.12),transparent 60%);
+  --btn-shadow:0 8px 20px -10px rgba(47,122,86,.7); --pol-text:#55705f;
+}
+[data-palette="peach"]{
+  --background:#fdeee3; --surface:#fffaf6; --surface-secondary:#f6dcc8;
+  --text-primary:#3d2519; --text-secondary:#7a5a4a;
+  --accent:#d1603a; --accent-secondary:#f0a07c; --gold:#d9a05b; --on-accent:#ffffff;
+  --border:rgba(209,96,58,.18); --shadow:0 18px 40px -20px rgba(209,96,58,.4);
+  --paper:#fffcf8; --paper-edge:rgba(209,96,58,.14);
+  --env-front:linear-gradient(180deg,#fae6d4,#f2d2b8); --env-flap:linear-gradient(180deg,#f6dcc6,#edc8a8); --env-inner:#e8c0a0;
+  --bg-image:radial-gradient(900px 500px at 85% -5%,rgba(240,160,124,.24),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(209,96,58,.12),transparent 60%);
+  --btn-shadow:0 8px 20px -10px rgba(209,96,58,.7); --pol-text:#7a5a4a;
+}
+[data-palette="winter"]{
+  --background:#e8f0f8; --surface:#ffffff; --surface-secondary:#d4e3f0;
+  --text-primary:#1b2f44; --text-secondary:#52687d;
+  --accent:#c0272d; --accent-secondary:#2f7d4f; --gold:#d4a847; --on-accent:#ffffff;
+  --border:rgba(192,39,45,.18); --shadow:0 18px 40px -20px rgba(192,39,45,.4);
+  --paper:#ffffff; --paper-edge:rgba(192,39,45,.14);
+  --env-front:linear-gradient(180deg,#f4f9ff,#e2edf8); --env-flap:linear-gradient(180deg,#eaf3fb,#d6e5f2); --env-inner:#cfe0ef;
+  --bg-image:radial-gradient(900px 500px at 85% -5%,rgba(47,125,79,.24),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(192,39,45,.12),transparent 60%);
+  --btn-shadow:0 8px 20px -10px rgba(192,39,45,.7); --pol-text:#52687d;
+}
+[data-palette="midnight"]{
+  --background:#0f1726; --surface:#172238; --surface-secondary:#212f4a;
+  --text-primary:#e8eefc; --text-secondary:#9fb0d0;
+  --accent:#8dbbff; --accent-secondary:#4f80d8; --gold:#cfe0ff; --on-accent:#0c1424;
+  --border:rgba(141,187,255,.22); --shadow:0 0 0 1px rgba(141,187,255,.1),0 24px 50px -22px rgba(60,110,220,.6);
+  --paper:#1e2b44; --paper-edge:rgba(141,187,255,.22);
+  --env-front:linear-gradient(180deg,#2b3c5e,#223250); --env-flap:linear-gradient(180deg,#34486e,#293a5c); --env-inner:#1b2840;
+  --bg-image:radial-gradient(1000px 560px at 85% -10%,rgba(80,130,230,.28),transparent 60%),radial-gradient(900px 520px at 0% 105%,rgba(70,100,200,.2),transparent 60%);
+  --grain-op:.14; --grain-blend:screen; --btn-shadow:0 0 0 1px rgba(141,187,255,.35),0 0 22px -6px rgba(100,150,255,.6); --pol-text:#cfdcf5;
+}

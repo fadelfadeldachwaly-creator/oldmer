@@ -1,0 +1,11 @@
+/* ===== Fawzeyaa atmosphere: floating ghosts and stars (hidden in the default theme) ===== */
+.fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:var(--ghost-display)}
+.fx .fg{position:absolute;bottom:-90px;width:var(--s,44px);color:#cbb8ff;opacity:.16;animation:drift var(--d,26s) linear var(--del,0s) infinite;will-change:transform}
+.fx .fg svg{width:100%;display:block}
+@keyframes drift{0%{transform:translate(0,0) rotate(-4deg)}25%{transform:translate(18px,-30vh) rotate(4deg)}50%{transform:translate(-14px,-60vh) rotate(-4deg)}75%{transform:translate(16px,-90vh) rotate(4deg)}100%{transform:translate(0,-125vh) rotate(-4deg)}}
+.fx .st{position:absolute;width:3px;height:3px;border-radius:50%;background:#e8dcff;opacity:.5;animation:twinkle 3.2s ease-in-out var(--del,0s) infinite}
+@keyframes twinkle{50%{opacity:.08;transform:scale(.6)}}
+main,.topbar,.bnav{position:relative}
+.topbar,.bnav,.more{position:fixed}
+
+

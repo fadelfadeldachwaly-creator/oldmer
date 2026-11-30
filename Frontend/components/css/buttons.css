@@ -1,0 +1,15 @@
+/* ===== Buttons ===== */
+.btn{display:inline-flex;align-items:center;gap:.55em;justify-content:center;padding:.8em 1.5em;border-radius:var(--btn-radius);background:var(--accent);color:var(--on-accent);font-weight:600;font-size:.98rem;box-shadow:var(--btn-shadow);transition:transform .25s var(--ease),box-shadow .25s,background-color var(--transition-duration);min-height:46px;text-decoration:none}
+.btn:hover{transform:var(--btn-hover)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--text-primary);box-shadow:none;border:1.5px solid var(--border)}
+.btn.small{padding:.5em 1.1em;min-height:38px;font-size:.9rem}
+
+
+/* round icon buttons (player, mini player) */
+.icon-btn{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--border);color:var(--text-primary);background:var(--surface);transition:transform .2s var(--ease),border-color .2s,color .2s,background .2s}
+.icon-btn:hover:not(:disabled){border-color:var(--accent);color:var(--accent);transform:scale(1.08)}
+.icon-btn:active:not(:disabled){transform:scale(.92)}
+.icon-btn:disabled{opacity:.4;cursor:default}
+.icon-btn.big{width:56px;height:56px;background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.icon-btn.big:hover:not(:disabled){color:var(--on-accent)}

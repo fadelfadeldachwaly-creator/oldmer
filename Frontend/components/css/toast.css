@@ -1,0 +1,20 @@
+/* ===== Toast ===== */
+.toast{position:fixed;left:50%;bottom:calc(96px + var(--safe-b));transform:translateX(-50%);z-index:1200;max-width:min(92vw,420px);display:flex;gap:12px;align-items:center;background:var(--paper);color:var(--text-primary);border:1px solid var(--paper-edge);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);font-family:var(--font-head);font-size:1.2rem;font-weight:600;line-height:1.25;animation:rise .4s var(--ease);text-align:left}
+.toast img{width:46px;height:auto;flex:none}
+@media(min-width:1100px){.toast{bottom:30px}}
+
+/* ===== Fawzeyaa peeking in from the edge ===== */
+.peek{position:fixed;z-index:1100;border:0;background:none;padding:0;cursor:pointer;display:block;transition:transform .5s cubic-bezier(.2,.9,.3,1.2),opacity .35s}
+.peek img{display:block;width:clamp(120px,32vw,170px);height:auto;border-radius:0;border:0;background:none;box-shadow:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+.peek-say{position:absolute;padding:.35em .8em;border-radius:14px;background:var(--surface);color:var(--text-primary);font-family:'Caveat',cursive;font-size:1.6rem;line-height:1.1;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.3);border:1px solid var(--accent)}
+.peek-left{left:0;top:var(--pos);transform:translateX(-92%) rotate(-6deg)}
+.peek-left.in{transform:translateX(-18%) rotate(-6deg)}
+.peek-left .peek-say{left:calc(100% - 14px);top:-10px}
+.peek-right{right:0;top:var(--pos);transform:translateX(92%) rotate(6deg)}
+.peek-right.in{transform:translateX(18%) rotate(6deg)}
+.peek-right .peek-say{right:calc(100% - 14px);top:-10px}
+.peek-bottom{left:var(--pos);bottom:0;transform:translateY(92%) rotate(3deg)}
+.peek-bottom.in{transform:translateY(22%) rotate(3deg)}
+.peek-bottom .peek-say{left:50%;bottom:calc(100% + 4px);translate:-50% 0}
+.peek.poof{opacity:0;transform:scale(.4) rotate(12deg)!important}
+@media(prefers-reduced-motion:reduce){.peek{transition:opacity .3s}.peek-left,.peek-right,.peek-bottom{opacity:0}.peek-left.in,.peek-right.in,.peek-bottom.in{opacity:1}}

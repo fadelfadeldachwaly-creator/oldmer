@@ -1,0 +1,7 @@
+/* ===== Fixed Fawzeyaa button (always reachable) ===== */
+#fawzBtn{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:12px;z-index:1500;display:flex;align-items:center;gap:.45em;padding:.5em 1em .5em .8em;min-height:42px;border-radius:var(--btn-radius);background:var(--surface);color:var(--text-primary);border:1.5px solid var(--border);box-shadow:var(--shadow);font-weight:600;font-size:.92rem;transition:transform .25s var(--ease),background-color .4s,border-color .4s}
+#fawzBtn:hover{transform:var(--btn-hover)}
+#fawzBtn[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+#fawzBtn .ic{width:1.3em;height:1.3em}
+#wash{position:fixed;inset:0;z-index:1400;pointer-events:none;opacity:0;background:radial-gradient(circle,var(--accent) 0%,transparent 70%)}
+

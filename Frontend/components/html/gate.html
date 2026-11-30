@@ -1,0 +1,19 @@
+<!-- 1. Password -->
+<div id="gate" class="screen" hidden>
+  <form class="gate-card" id="gateForm" autocomplete="off">
+    <div class="gate-seal" aria-hidden="true">♡</div>
+    <h1 id="gateTitle"></h1>
+    <p id="gatePrompt"></p>
+    <div class="gate-form">
+      <label class="sr" for="gateInput">Password</label>
+      <div class="field">
+        <input id="gateInput" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" placeholder="Password">
+        <button type="button" id="gateShow" aria-label="Show password">Show</button>
+      </div>
+      <button class="btn" type="submit">Come in</button>
+      <p class="gate-msg" id="gateMsg" role="alert"></p>
+      <p class="gate-hint" id="gateHint"></p>
+    </div>
+  </form>
+</div>
+
