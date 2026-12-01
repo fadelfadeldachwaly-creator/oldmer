@@ -25,6 +25,13 @@ fs.cpSync(P('Database/assets/images'), path.join(dist, 'media'), { recursive: tr
 if (fs.existsSync(P('Database/assets/videos'))) fs.cpSync(P('Database/assets/videos'), path.join(dist, 'media'), { recursive: true, filter: visible });
 fs.cpSync(P('Database/songs'), path.join(dist, 'songs'), { recursive: true, filter: s => visible(s) && !/\.txt$/i.test(s) });
 fs.cpSync(P('Database/assets/icons'), path.join(dist, 'icons'), { recursive: true, filter: visible });
+/* Netlify refuses file names with # or ? in them: give such files a safe name inside dist (your own files are not touched) */
+const makeSafe = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+  let full = path.join(d, e.name);
+  if (/[#?]/.test(e.name)) { const safe = path.join(d, e.name.replace(/[#?]/g, '_')); fs.renameSync(full, safe); full = safe; }
+  if (e.isDirectory()) makeSafe(full);
+} };
+makeSafe(dist);
 /* the offline worker and the manifest must sit at the site root */
 fs.copyFileSync(P('Frontend/cache-data/sw.js'), path.join(dist, 'sw.js'));
 fs.copyFileSync(P('Frontend/cache-data/manifest.webmanifest'), path.join(dist, 'manifest.webmanifest'));
@@ -34,7 +41,7 @@ const readJson = f => JSON.parse(fs.readFileSync(P(f), 'utf8'));
 const data = {
   content: readJson('Database/data/content.json'),
   people: readJson('Database/data/people.json'),
-  songs: scanSongs(P('Database/songs')),
+  songs: scanSongs(path.join(dist, 'songs')),   /* scanned from dist so the links match the safe file names */
   media: scanMedia(P('Database/assets/images')),
   shell: listShell(P('Frontend'))
 };
